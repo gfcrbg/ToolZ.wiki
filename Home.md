@@ -12,7 +12,7 @@
 
 [ToolZ Documentation](https://toolzdocs.wordpress.com/)
 
-[Sassie Customizations](https://docs.google.com/spreadsheets/d/1dO0FTBS60Dtp2nSzEDF-jvqf_noWmago_QfEilKTZn0/edit?usp=sharing)
+[Sassie Customizations sheet](https://docs.google.com/spreadsheets/d/1dO0FTBS60Dtp2nSzEDF-jvqf_noWmago_QfEilKTZn0/edit?usp=sharing)
 
 [ToolZ Catalog - forthcoming]()
 
