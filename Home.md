@@ -29,7 +29,7 @@
 ### GitHub
 This wiki is the hub for all things ToolZ.  
 
-The ToolZ [repo](https://github.com/gfcrbg/RuleZ) contains the code for every scorecard listed in the Sassie Customization sheet.  
+The ToolZ [repo](https://github.com/gfcrbg/ToolZ) contains the code for every scorecard listed in the Sassie Customization sheet.  
 Copy the finalized code from the ToolZ IDE and paste in the ToolZ repo.  Commit to respected file.
 
 ***
