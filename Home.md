@@ -1,8 +1,8 @@
 ### Contents
-- [Reference](https://github.com/gfcrbg/RuleZ/wiki#reference)  
-- [Workflow](https://github.com/gfcrbg/RuleZ/wiki#workflow)  
-- [GitHub](https://github.com/gfcrbg/RuleZ/wiki#github)   
-- [Training](https://github.com/gfcrbg/RuleZ/wiki#training)    
+- [Reference](https://github.com/gfcrbg/ToolZ/wiki#reference)  
+- [Workflow](https://github.com/gfcrbg/ToolZ/wiki#workflow)  
+- [GitHub](https://github.com/gfcrbg/ToolZ/wiki#github)   
+- [Training](https://github.com/gfcrbg/ToolZ/wiki#training)    
  
 ***
 
